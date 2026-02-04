@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Key Events</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>      
+    <div class="container">
+        <section>
+            <div class="mouse">
+                <p id="mouse"></p>
+            </div>
+            <div class="key">
+                <p id="key"></p>
+            </div>
+        </section>
+        <section>
+            <div class="button">
+                <p id="buttonpres"></p>
+                <button id="button" onclick="clicked()" onmouseenter="hovered()" onmouseleave="resetText()"></button>
+            </div>
+        </section>
+    </div>
+  <script src="script.js"></script>
+</body>
+</html>
